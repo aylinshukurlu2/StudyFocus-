@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#29231f">
+<title>StudyFocus — Öyrən, sına, inkişaf et</title>
+<style>
+:root{--ink:#29231f;--muted:#82766c;--paper:#f5f0e8;--card:#fffdf9;--line:#e6ddd1;--brown:#76543b;--gold:#c49a62;--sage:#78836d;--rose:#b77c70;--shadow:0 16px 45px #30251a12}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select{font:inherit}button{cursor:pointer}.shell{max-width:1180px;margin:auto;padding:0 24px}.topbar{position:sticky;top:0;z-index:10;background:#29231ff2;color:#fff;border-bottom:1px solid #ffffff18;backdrop-filter:blur(12px)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;gap:11px;align-items:center;font-family:Georgia,serif;font-size:23px;letter-spacing:.2px}.brandmark{width:37px;height:37px;border:1px solid #c49a62;border-radius:50%;display:grid;place-items:center;color:#d9b47d;font-size:18px}.navlinks{display:flex;gap:22px;align-items:center;color:#e8ddd0;font-size:13px}.navlinks a{color:inherit;text-decoration:none}.navlinks a:hover{color:#e0bd8a}.hero{padding:58px 0 42px;display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}.eyebrow{text-transform:uppercase;letter-spacing:2.4px;color:var(--brown);font-size:11px;font-weight:800}.hero h1{font:clamp(38px,5vw,62px)/1.06 Georgia,serif;letter-spacing:-1.5px;margin:16px 0}.hero h1 em{color:var(--brown);font-weight:400}.hero p{color:var(--muted);font-size:16px;line-height:1.8;max-width:560px}.hero-actions{display:flex;gap:12px;margin-top:25px;flex-wrap:wrap}.btn{border:0;border-radius:8px;padding:13px 19px;font-weight:700;font-size:13px;transition:.2s}.btn.primary{background:var(--brown);color:white}.btn.primary:hover{background:#5d402d;transform:translateY(-1px)}.btn.secondary{background:#fffdf9;border:1px solid var(--line);color:var(--ink)}.hero-art{min-height:290px;border-radius:18px;background:linear-gradient(140deg,#47372b,#241e19);position:relative;overflow:hidden;box-shadow:var(--shadow);padding:28px;color:#f8f0e5}.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #d2b18455;border-radius:50%;width:270px;height:270px;right:-35px;top:-95px}.hero-art:after{width:200px;height:200px;right:0;top:-60px}.art-label{font:italic 14px Georgia;color:#d6b98e}.art-title{font:34px Georgia;max-width:260px;margin:25px 0 10px;line-height:1.13}.art-sub{font-size:12px;color:#d7c9b8;line-height:1.7}.bookstack{position:absolute;bottom:22px;right:24px;display:flex;align-items:end;gap:7px;transform:rotate(-7deg)}.book{width:45px;border-radius:4px 7px 7px 4px;background:#a87852;height:105px;box-shadow:inset 5px 0 #ffffff20}.book:nth-child(2){height:130px;background:#7b806b}.book:nth-child(3){height:87px;background:#b78c62}.art-stamp{position:absolute;bottom:28px;left:28px;border:1px solid #c49a6277;padding:8px 12px;border-radius:4px;color:#dfc39a;font:italic 12px Georgia}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:5px 0 42px}.stat{background:#fffdf9;border:1px solid var(--line);border-radius:12px;padding:17px 19px}.stat strong{font:27px Georgia;color:var(--brown);display:block}.stat span{font-size:12px;color:var(--muted)}
+.section-head{display:flex;justify-content:space-between;align-items:end;margin:38px 0 17px}.section-head h2{font:30px Georgia;margin:7px 0 0}.section-head p{color:var(--muted);font-size:13px;margin:0}.subjects{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.subject{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:0 5px 20px #30251a08;position:relative;overflow:hidden}.subject:after{content:"";position:absolute;width:100px;height:100px;border:1px solid #b68d5b33;border-radius:50%;right:-42px;top:-42px}.subject-icon{width:42px;height:42px;border-radius:11px;display:grid;place-items:center;background:#efe6da;color:var(--brown);font-size:20px}.subject h3{font:22px Georgia;margin:17px 0 7px}.subject p{font-size:12px;color:var(--muted);line-height:1.65;min-height:40px}.subject-meta{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);padding:13px 0;border-top:1px solid var(--line);margin-top:15px}.subject .btn{width:100%}.filters{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.filters input,.filters select{background:#fffdf9;border:1px solid var(--line);border-radius:8px;padding:11px 12px;color:var(--ink);font-size:13px}.test-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.test-tile{background:#fffdf9;border:1px solid var(--line);border-radius:10px;padding:14px;text-align:left;color:var(--ink);transition:.18s}.test-tile:hover{border-color:var(--gold);transform:translateY(-2px)}.test-tile b{font:19px Georgia;display:block;margin-bottom:5px}.test-tile span{font-size:10px;color:var(--muted)}.test-tile.done{background:#f0f2eb;border-color:#d5ddce}.progress-wrap{height:5px;background:#e9e1d7;border-radius:9px;overflow:hidden;margin-top:10px}.progress-wrap i{display:block;height:100%;background:var(--sage)}
+footer{margin-top:65px;background:#29231f;color:#d8cbbb;padding:32px 0}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer-inner strong{font:20px Georgia;color:#fff}.footer-inner small{font-size:11px;color:#aa9d8e}
+.overlay{position:fixed;inset:0;background:#211b17d9;z-index:30;display:none;align-items:center;justify-content:center;padding:18px}.overlay.show{display:flex}.exam{width:min(900px,100%);max-height:94vh;overflow:auto;background:var(--paper);border-radius:16px;box-shadow:0 25px 80px #0005}.exam-head{padding:18px 24px;background:#29231f;color:white;display:flex;justify-content:space-between;align-items:center;gap:15px}.exam-head h2{font:22px Georgia;margin:0}.exam-head small{color:#d0c0ae}.timer{font-variant-numeric:tabular-nums;color:#e4c18d;font-weight:800;font-size:18px}.exam-body{padding:24px}.exam-progress{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin-bottom:10px}.bar{height:5px;background:#e4dbcf;border-radius:8px;margin-bottom:24px;overflow:hidden}.bar span{display:block;height:100%;background:var(--brown);width:0}.q-number{color:var(--brown);font-weight:800;font-size:11px;letter-spacing:1.5px;text-transform:uppercase}.question{font:24px/1.45 Georgia;margin:12px 0 22px}.options{display:grid;gap:10px}.option{display:flex;gap:12px;align-items:flex-start;padding:14px 15px;background:#fffdf9;border:1px solid var(--line);border-radius:9px;text-align:left;color:var(--ink);font-size:14px;line-height:1.5}.option:hover{border-color:#b99468}.option .letter{width:25px;height:25px;flex:0 0 25px;border-radius:50%;display:grid;place-items:center;background:#f0e9df;color:var(--brown);font-size:11px;font-weight:800}.option.selected{border-color:var(--brown);background:#f2ebe2}.option.correct{border-color:#718468;background:#edf2e9}.option.wrong{border-color:#b77c70;background:#f7ece9}.explain{display:none;margin-top:15px;padding:14px;border-radius:9px;background:#eee9df;color:#5c5147;font-size:13px;line-height:1.65}.explain.show{display:block}.exam-actions{display:flex;justify-content:space-between;gap:10px;margin-top:24px}.exam-actions .btn{min-width:115px}.close{background:transparent;color:white;border:1px solid #ffffff44;border-radius:7px;padding:8px 12px;font-size:12px}.result{text-align:center;padding:20px 0}.score-ring{width:130px;height:130px;border-radius:50%;border:8px solid #e4dbcf;border-top-color:var(--sage);display:grid;place-items:center;margin:18px auto}.score-ring strong{font:34px Georgia}.result h3{font:30px Georgia;margin:10px}.result p{color:var(--muted);font-size:13px;line-height:1.7}.result-breakdown{display:flex;justify-content:center;gap:25px;margin:20px 0}.result-breakdown b{display:block;font:22px Georgia}.result-breakdown span{font-size:11px;color:var(--muted)}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:38px}.hero-art{min-height:240px}.subjects{grid-template-columns:1fr}.test-grid{grid-template-columns:repeat(3,1fr)}.navlinks{display:none}.stats{gap:8px}.stat{padding:13px}.stat strong{font-size:22px}.section-head{align-items:start;flex-direction:column;gap:8px}.footer-inner{align-items:start;flex-direction:column}}
+@media(max-width:430px){.shell{padding:0 15px}.brand{font-size:20px}.hero h1{font-size:42px}.test-grid{grid-template-columns:repeat(2,1fr)}.exam-body{padding:18px}.question{font-size:21px}.exam-head{padding:15px}.exam-head h2{font-size:18px}.stats{grid-template-columns:1fr 1fr}.stats .stat:last-child{display:none}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="shell nav"><div class="brand"><span class="brandmark">S</span> StudyFocus</div><nav class="navlinks"><a href="#fennler">Fənlər</a><a href="#sinaglar">Sınaqlar</a><a href="#haqqinda">Haqqımızda</a></nav><a href="#sinaglar"><button class="btn" style="background:#c49a62;color:#29231f;padding:10px 15px">Sınağa başla ↗</button></a></div></header>
+<main class="shell">
+<section class="hero"><div><div class="eyebrow">DİM hazırlığı · 11-ci sinif</div><h1>Öyrən. Sına.<br><em>İrəlilə.</em></h1><p>Hədəfinə doğru hər gün bir addım. StudyFocus ilə Azərbaycan dili, Riyaziyyat və İngilis dili üzrə biliklərini yoxla, səhvlərini öyrən və nəticələrini izlə.</p><div class="hero-actions"><a href="#fennler"><button class="btn primary">Fənləri kəşf et →</button></a><a href="#sinaglar"><button class="btn secondary">Sınaqlara bax</button></a></div></div><div class="hero-art"><div class="art-label">your quiet place to grow</div><div class="art-title">A focused mind can go far.</div><div class="art-sub">Kiçik addımlar. Davamlı çalışma.<br>Böyük nəticələr.</div><div class="art-stamp">STUDY • PRACTICE • SUCCEED</div><div class="bookstack"><div class="book"></div><div class="book"></div><div class="book"></div></div></div></section>
+<section class="stats"><div class="stat"><strong>3</strong><span>Əsas fənn</span></div><div class="stat"><strong>90</strong><span>Hazırlanmış sınaq</span></div><div class="stat"><strong>25</strong><span>Hər sınaqda sual</span></div></section>
+<section id="fennler"><div class="section-head"><div><div class="eyebrow">Fənn seçimi</div><h2>Bu gün nə çalışırıq?</h2></div><p>Özünə uyğun fənni seç və başla.</p></div><div class="subjects">
+<article class="subject"><div class="subject-icon">文</div><h3>Azərbaycan dili</h3><p>Orfoqrafiya, fonetika, leksika, morfologiya, sintaksis və mətn üzrə çalışmalar.</p><div class="subject-meta"><span>30 sınaq</span><span>25 sual / sınaq</span></div><button class="btn primary" onclick="showTests('az')">Sınaqları aç →</button></article>
+<article class="subject"><div class="subject-icon">∑</div><h3>Riyaziyyat</h3><p>Mövzular üzrə ayrıca çalışmalar və bütün mövzuları əhatə edən qarışıq sınaqlar.</p><div class="subject-meta"><span>30 sınaq</span><span>Mövzu + qarışıq</span></div><button class="btn primary" onclick="showTests('math')">Sınaqları aç →</button></article>
+<article class="subject"><div class="subject-icon">Aa</div><h3>İngilis dili</h3><p>Grammar, vocabulary, reading və gündəlik istifadə bacarıqlarını yoxla.</p><div class="subject-meta"><span>30 sınaq</span><span>Mixed format</span></div><button class="btn primary" onclick="showTests('en')">Sınaqları aç →</button></article>
+</div></section>
+<section id="sinaglar" style="padding-top:24px"><div class="section-head"><div><div class="eyebrow">Məşq mərkəzi</div><h2 id="testTitle">Sınaqlar</h2></div><p id="testSubtitle">Əvvəlcə bir fənn seç.</p></div><div class="filters"><input id="testSearch" placeholder="Sınaq axtar..." oninput="renderTests()"><select id="testType" onchange="renderTests()"><option value="all">Bütün sınaqlar</option><option value="topic">Mövzu üzrə</option><option value="mixed">Qarışıq</option></select></div><div class="test-grid" id="testGrid"><div style="color:#82766c;font-size:13px;grid-column:1/-1;padding:20px 0">Sınaqları görmək üçün yuxarıdan fənn seç.</div></div></section>
+<section id="haqqinda" style="padding:30px 0 8px"><div class="section-head"><div><div class="eyebrow">StudyFocus haqqında</div><h2>İnkişafını izlə.</h2></div></div><p style="color:var(--muted);font-size:14px;line-height:1.8;max-width:760px">Hər sınaqdan sonra düzgün və səhv cavablarını, nəticəni və sualların izahını görə bilərsən. Nəticələrin bu cihazda yadda saxlanılır. StudyFocus müstəqil tədris layihəsidir; suallar DİM-in rəsmi sualları deyil, imtahan üslubunda hazırlanmış nümunə tapşırıqlardır.</p></section>
+</main>
+<footer><div class="shell footer-inner"><div><strong>StudyFocus</strong><br><small>Öyrən. Sına. İrəlilə.</small></div><small>© 2026 StudyFocus · Təhsil məqsədli müstəqil layihə</small></div></footer>
+<div class="overlay" id="overlay"><div class="exam"><div class="exam-head"><div><h2 id="examTitle">Sınaq</h2><small id="examSub">25 sual · DİM üslubu</small></div><div style="display:flex;align-items:center;gap:15px"><div class="timer" id="timer">00:00</div><button class="close" onclick="closeExam()">Bağla ×</button></div></div><div class="exam-body" id="examContent"></div></div></div>
+<script>
+const subjects={az:{name:"Azərbaycan dili",type:"topic"},math:{name:"Riyaziyyat",type:"topic"},en:{name:"İngilis dili",type:"mixed"}};
+let activeSubject=null,activeTest=1,questions=[],answers={},current=0,seconds=0,tick=null,finished=false;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function seeded(n){let x=(n*9301+49297)%233280;return ()=>{x=(x*9301+49297)%233280;return x/233280}}
+function shuffle(a,r){let b=[...a];for(let i=b.length-1;i>0;i--){let j=Math.floor(r()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b}
+function mc(q,correct,wrong,why){let opts=shuffle([correct,...wrong],seeded(q.length+correct.length));return {q,opts,ans:opts.indexOf(correct),why}}
+function mathQuestions(seed){
+ let r=seeded(seed*71+11),n=(a,b)=>Math.floor(r()*(b-a+1))+a, out=[];
+ for(let i=0;i<25;i++){let k=(i+seed)%10,a,b,c,ans,q,wrong,why;
+ switch(k){
+ case 0:a=n(2,12);b=n(2,15);ans=a+b;q=`${a} + ${b} ifadəsinin qiymətini tapın.`;wrong=[ans+1,ans-1,ans+2].map(String);break;
+ case 1:a=n(3,12);b=n(2,9);ans=a*b;q=`${a} · ${b} hasilini hesablayın.`;wrong=[ans+a,ans-b,ans+2].map(String);break;
+ case 2:a=n(2,9);b=n(2,8);ans=a*b;q=`x + ${a} = ${ans} tənliyini həll edin.`;ans=ans-a;wrong=[ans+1,ans-1,ans+2].map(String);break;
+ case 3:a=n(2,8)*10; b=n(1,9);ans=a*b/100;q=`${a} ədədinin ${b*10}%-ni tapın.`;wrong=[ans+1,ans-1,ans+2].map(String);break;
+ case 4:a=n(2,8);b=n(2,8);ans=a*a+b*b;q=`Katetləri ${a} sm və ${b} sm olan düzbucaqlı üçbucağın hipotenuzunun kvadratını tapın.`;wrong=[ans+1,ans-2,ans+4].map(String);break;
+ case 5:a=n(2,9);b=n(2,9);ans=a+b;q=`Ədədi silsilənin ilk həddi ${a}, fərqi ${b}-dir. İkinci həddi tapın.`;ans=a+b;wrong=[a+b+1,a+b-1,a+b+2].map(String);break;
+ case 6:a=n(2,8);b=n(2,8);ans=a+b;q=`Qutuda ${a} qırmızı və ${b} mavi kürə var. Təsadüfi seçilən kürənin qırmızı olma ehtimalının surəti neçədir?`;ans=a;wrong=[b,a+1,1].map(String);break;
+ case 7:a=n(2,10);b=n(2,8);ans=a*b;q=`Tərəfləri ${a} sm və ${b} sm olan düzbucaqlının sahəsini tapın.`;wrong=[2*(a+b),a+b,a*b+2].map(String);break;
+ case 8:a=n(2,9);b=n(2,9);ans=a+b;q=`${a}x = ${a*b} tənliyində x-i tapın.`;ans=b;wrong=[b+1,b-1,a].map(String);break;
+ default:a=n(2,9);b=n(2,9);ans=a+b;q=`${a} və ${b} ədədlərinin ədədi ortasını tapın.`;ans=(a+b)/2;wrong=[ans+1,ans-1,ans+2].map(String);break;
+ }
+ let correct=String(ans);wrong=[...new Set(wrong.map(String).filter(x=>x!==correct))];while(wrong.length<3)wrong.push(String(Number(correct)+wrong.length+3));
+ why=`Düzgün cavab ${correct}-dir. Şərtdə verilən əməliyyatı ardıcıllıqla tətbiq etdikdə bu nəticə alınır.`;
+ out.push(mc(q,correct,wrong.slice(0,3),why));
+ }return out;
+}
+const azBank=[
+["“Məktəbli” sözündə neçə heca var?","3",["2","4","5"],"Söz sait səslərin sayına uyğun olaraq üç hecaya ayrılır: mək-təb-li."],
+["Hansı söz düzəltmə sözdür?","duzlu",["daş","ev","su"],"“Duzlu” sözündə -lu şəkilçisi yeni söz yaradır."],
+["Hansı cümlədə mübtəda buraxılmışdır?","Sabah görüşərik.",["Şagird kitab oxuyur.","Günəş doğdu.","Uşaqlar oynayırlar."],"“Sabah görüşərik” cümləsində mübtəda kontekstdən anlaşılır."],
+["“Cəsur” sözünün sinonimini seçin.","igid",["qorxaq","zəif","laqeyd"],"“İgid” və “cəsur” yaxınmənalı sözlərdir."],
+["Hansı söz isimdir?","sevinc",["gözəl","qaçmaq","sürətlə"],"“Sevinc” əşya və anlayış adı bildirən isimdir."],
+["Hansı söz sifətdir?","maraqlı",["maraq","maraqlanmaq","maraqlıca"],"“Maraqlı” əlamət bildirir və sifətdir."],
+["“Uşaqlar bağçada oynayırlar.” cümləsində xəbər hansıdır?","oynayırlar",["Uşaqlar","bağçada","cümlədə xəbər yoxdur"],"Xəbər mübtədanın hərəkətini bildirən “oynayırlar” sözüdür."],
+["Hansı söz antonim cütü yaradır?","geniş — dar",["böyük — iri","sürətli — cəld","gözəl — qəşəng"],"“Geniş” və “dar” əksmənalıdır."],
+["Hansı sözdə ahəng qanunu pozulub?","kitabxana",["qapılar","güllər","uşaqlar"],"“Kitabxana” sözündə qalın və incə saitlər birlikdə işlənir."],
+["Hansı cümlə mürəkkəb cümlədir?","Yağış yağırdı, biz evdə qaldıq.",["Mən kitab oxudum.","Hava soyuqdur.","O, məktəbə getdi."],"İki qrammatik əsas var: yağış yağırdı; biz qaldıq."],
+["“Yazıçı” sözünün kökü hansıdır?","yaz",["yazı","yazıç","çı"],"Sözün kökü “yaz”dır; digər hissələr sözdüzəldici şəkilçilərdir."],
+["Hansı söz zərfdir?","sakitcə",["sakit","sakitlik","sakitləşmək"],"“Sakitcə” hərəkətin tərzini bildirir."],
+["Hansı cümlədə vergül düzgün işlənib?","Aysel, kitabı mənə ver.",["Aysel kitabı, mənə ver.","Aysel kitabı mənə, ver.","Aysel kitabı mənə ver,"],"Xitab olan “Aysel” sözündən sonra vergül qoyulur."],
+["Hansı söz saydır?","on beş",["beşinciyə","beşlik","beşlikdə"],"“On beş” miqdar sayıdır."],
+["Hansı söz əvəzlikdir?","həmin",["kitab","oxumaq","gözəl"],"“Həmin” işarə əvəzliyidir."],
+["Hansı söz feildir?","düşünür",["düşüncə","düşüncəli","düşünərək"],"“Düşünür” təsriflənən feildir."],
+["Hansı sözün yazılışı düzgündür?","məsuliyyət",["məhsuliyyət","məsuliyət","məsuliyyətə"],"Normativ yazılış “məsuliyyət” şəklindədir."],
+["Hansı cümlə sual cümləsidir?","Sən sabah gələcəksənmi?",["Sabah hava açılacaq.","Nə gözəl gündür!","Qapını bağla."],"Sual ədatı -mi sual mənası yaradır."],
+["“Qızıl payız” birləşməsində “qızıl” sözü hansı mənadadır?","məcazi",["həqiqi","terminoloji","omonim"],"Burada payızın rəngi qızıla bənzədilir."],
+["Hansı söz mürəkkəb sözdür?","ayaqqabı",["ayaq", "qab", "ayaqlı"],"“Ayaqqabı” iki kökün birləşməsi ilə yaranıb."],
+["Hansı cümlədə tamamlıq var?","Mən məktubu yazdım.",["Günəş parlayır.","Uşaq yatdı.","Hava qaraldı."],"“Məktubu” təsirlik halda işlənmiş tamamlıqdır."],
+["Hansı söz qoşmadır?","üçün",["mən", "və", "amma"],"“Üçün” qoşmadır və sözlər arasında məna əlaqəsi yaradır."],
+["Hansı sözün tərkibində düzəltmə şəkilçisi var?","dostluq",["dost", "daş", "yol"],"Dost + -luq: sözdüzəldici şəkilçi yeni isim yaradır."],
+["Hansı cümlədə təyin işlənib?","Yaşıl yarpaqlar yellənirdi.",["Quşlar uçdu.","Uşaq güldü.","Dünən yağış yağdı."],"“Yaşıl” sözü yarpaqların əlamətini bildirən təyindir."],
+["“Səssiz” sözünün antonimi hansıdır?","səsli",["lal", "sakit", "dinməz"],"“Səsli” sözü “səssiz” sözünün əks mənasını bildirir."]
+];
+const enBank=[
+["Choose the correct option: She ___ to school every day.","goes",["go","going","gone"],"With he/she/it in the Present Simple, the verb takes -s/-es."],
+["If I ___ more time, I would learn another language.","had",["have","will have","am having"],"Second conditional: If + past simple, would + infinitive."],
+["The project ___ by the students yesterday.","was completed",["completed","is completing","has complete"],"Past Simple passive: was/were + past participle."],
+["Choose the closest meaning of “reliable”.","dependable",["ordinary","temporary","uncertain"],"Reliable means someone or something can be trusted."],
+["I have lived here ___ 2020.","since",["for","during","from"],"Use since with a starting point in time."],
+["Neither of the answers ___ correct.","is",["are","were","be"],"Neither is generally treated as singular in this structure."],
+["The lecture was so ___ that everyone took notes.","informative",["informed","inform","informatively"],"An adjective is needed after “was so”."],
+["By the time we arrived, the film ___.","had started",["starts","has started","will start"],"Past Perfect describes an earlier past action."],
+["She is interested ___ environmental science.","in",["on","at","for"],"The adjective interested is followed by in."],
+["Choose the correct reported speech: He said, “I am tired.”","He said that he was tired.",["He said that I am tired.","He said he is tired yesterday.","He told that he tired."],"In reported speech, present simple/be often shifts back to past."],
+["The opposite of “scarce” is ___.","abundant",["rare","limited","insufficient"],"Scarce means not enough; abundant means plentiful."],
+["There are ___ students in the library today than yesterday.","fewer",["less","little","fewest"],"Fewer is used with countable plural nouns."],
+["I wish I ___ speak French fluently.","could",["can","will","am able"],"Wish + could expresses a desired ability."],
+["Choose the correct collocation.","make a decision",["do a decision","take a homework","make an effortly"],"The natural collocation is make a decision."],
+["Despite ___ tired, he finished the task.","being",["be","was","to be"],"Despite is followed by a noun or gerund."],
+["The woman ___ lives next door is a doctor.","who",["which","where","whose"],"Who refers to people in a defining relative clause."],
+["You ___ wear a seat belt; it is the law.","must",["might","would","could"],"Must expresses strong obligation."],
+["I haven't seen him ___ Monday.","since",["for","by","until"],"Since introduces the starting point."],
+["Choose the correctly spelled word.","accommodation",["accomodation","acommodation","accommadation"],"Accommodation has double c and double m."],
+["The meeting was postponed ___ the heavy rain.","because of",["although","despite of","whereas"],"Because of is followed by a noun phrase."],
+["Hardly had I arrived ___ the phone rang.","when",["than","then","while"],"The fixed structure is hardly ... when."],
+["She speaks English ___ than her brother.","more confidently",["confident","most confident","more confident"],"An adverb modifies the verb speaks; comparative form is more confidently."],
+["The word “maintain” is closest in meaning to ___.","preserve",["destroy","ignore","replace"],"Maintain can mean keep something in good condition or preserve it."],
+["If it rains tomorrow, we ___ at home.","will stay",["stayed","would stayed","have stayed"],"First conditional: If + present simple, will + infinitive."],
+["Not only ___ late, but he also forgot the documents.","was he",["he was","is he","he is"],"After fronted “not only”, subject and auxiliary are inverted."]
+];
+function makeQuestions(subject,test){
+ if(subject==='math')return mathQuestions(test*13);
+ const bank=subject==='az'?azBank:enBank,rot=(test-1)%bank.length;
+ return Array.from({length:25},(_,i)=>{let x=bank[(i+rot)%bank.length];return mc(x[0],x[1],x[2],x[3])});
+}
+function showTests(s){activeSubject=s;$('testTitle').textContent=subjects[s].name+' — sınaqlar';$('testSubtitle').textContent=s==='math'?'Mövzu üzrə və qarışıq sınaqlar':s==='en'?'Qarışıq formatlı 30 sınaq':'DİM üslubunda 30 sınaq';$('testType').value='all';renderTests();$('sinaglar').scrollIntoView({behavior:'smooth'})}
+function renderTests(){if(!activeSubject)return;let q=$('testSearch').value.toLowerCase(),type=$('testType').value,grid=$('testGrid');grid.innerHTML='';for(let i=1;i<=30;i++){let mixed=activeSubject==='math'?(i%5===0):activeSubject==='en';if(type==='topic'&&mixed||type==='mixed'&&!mixed)continue;let label=activeSubject==='math'?(mixed?'Qarışıq sınaq':'Mövzu sınağı'):activeSubject==='en'?'Mixed practice':'DİM sınağı';let title=`Sınaq ${String(i).padStart(2,'0')}`;if((title+' '+label).toLowerCase().includes(q)===false)continue;let key=activeSubject+'-'+i,score=JSON.parse(localStorage.getItem('sf-results')||'{}')[key];let b=document.createElement('button');b.className='test-tile'+(score?' done':'');b.innerHTML=`<b>${title}</b><span>${label} · 25 sual</span>${score?`<div class="progress-wrap"><i style="width:${score.percent}%"></i></div><span>${score.percent}% nəticə</span>`:''}`;b.onclick=()=>startTest(activeSubject,i);grid.appendChild(b)}if(!grid.children.length)grid.innerHTML='<div style="grid-column:1/-1;color:#82766c;padding:20px">Axtarışa uyğun sınaq tapılmadı.</div>'}
+function startTest(s,n){activeSubject=s;activeTest=n;questions=makeQuestions(s,n);answers={};current=0;seconds=0;finished=false;$('examTitle').textContent=subjects[s].name+' · Sınaq '+n;$('overlay').classList.add('show');renderQuestion();clearInterval(tick);tick=setInterval(()=>{seconds++;$('timer').textContent=fmt(seconds)},1000)}
+function fmt(s){return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}
+function renderQuestion(){let q=questions[current],chosen=answers[current];$('examSub').textContent='25 sual · DİM üslubunda';$('examContent').innerHTML=`<div class="exam-progress"><span>Sual ${current+1} / 25</span><span>${Object.keys(answers).length} cavab seçilib</span></div><div class="bar"><span style="width:${(current+1)/25*100}%"></span></div><div class="q-number">Sual ${String(current+1).padStart(2,'0')}</div><div class="question">${esc(q.q)}</div><div class="options">${q.opts.map((o,i)=>`<button class="option ${chosen===i?'selected':''}" onclick="choose(${i})"><span class="letter">${'ABCD'[i]}</span><span>${esc(o)}</span></button>`).join('')}</div><div class="exam-actions"><button class="btn secondary" onclick="prev()" ${current===0?'disabled':''}>← Əvvəlki</button><button class="btn primary" onclick="${current===24?'finishTest()':'next()'}">${current===24?'Sınağı bitir':'Növbəti →'}</button></div>`}
+function choose(i){answers[current]=i;renderQuestion()}
+function prev(){if(current>0){current--;renderQuestion()}}
+function next(){if(current<24){current++;renderQuestion()}}
+function finishTest(){clearInterval(tick);let correct=0;questions.forEach((q,i)=>{if(answers[i]===q.ans)correct++});let percent=Math.round(correct/25*100),key=activeSubject+'-'+activeTest,all=JSON.parse(localStorage.getItem('sf-results')||'{}');all[key]={correct,percent,seconds,date:new Date().toISOString()};localStorage.setItem('sf-results',JSON.stringify(all));finished=true;$('examContent').innerHTML=`<div class="result"><div class="eyebrow">Sınaq tamamlandı</div><div class="score-ring"><strong>${percent}%</strong></div><h3>${correct===25?'Mükəmməl nəticə!':correct>=19?'Çox yaxşı!':correct>=13?'Yaxşı başlanğıcdır!':'Davam et, alınacaq!'}</h3><p>25 sualdan ${correct} düzgün cavab verdin.<br>İstifadə etdiyin vaxt: ${fmt(seconds)}</p><div class="result-breakdown"><div><b>${correct}</b><span>Düzgün</span></div><div><b>${25-correct}</b><span>Səhv / boş</span></div><div><b>${fmt(seconds)}</b><span>Müddət</span></div></div><button class="btn primary" onclick="showReview()">Cavabları və izahları gör</button> <button class="btn secondary" onclick="closeExam()">Bağla</button></div>`;renderTests()}
+function showReview(){let c=0;$('examContent').innerHTML=`<div class="q-number">Nəticənin təhlili</div><h2 style="font:27px Georgia">Cavablar və izahlar</h2>`+questions.map((q,i)=>{let ok=answers[i]===q.ans;if(ok)c++;return `<div style="padding:16px 0;border-bottom:1px solid #e6ddd1"><div style="font-size:11px;color:#76543b;font-weight:800">SUAL ${i+1} · ${ok?'DÜZGÜN':'SƏHV / BOŞ'}</div><div style="font:18px Georgia;margin:8px 0 12px">${esc(q.q)}</div><div style="font-size:13px;line-height:1.7;color:#5c5147">Sənin cavabın: <b>${answers[i]===undefined?'Cavab verilməyib':esc(q.opts[answers[i]])}</b><br>Düzgün cavab: <b>${esc(q.opts[q.ans])}</b><br><span style="color:#82766c">${esc(q.why)}</span></div></div>`}).join('')+`<button class="btn primary" style="margin-top:20px" onclick="closeExam()">Bitir</button>`}
+function closeExam(){clearInterval(tick);$('overlay').classList.remove('show')}
+$('overlay').addEventListener('click',e=>{if(e.target===$('overlay'))closeExam()});
+document.addEventListener('keydown',e=>{if(!$('overlay').classList.contains('show')||finished)return;if(e.key==='ArrowRight')next();if(e.key==='ArrowLeft')prev();if(['1','2','3','4'].includes(e.key))choose(Number(e.key)-1)});
+
+// --- Tam sual bankı: 90 sınaq x 25 sual = 2250 tapşırıq ---
+function bankRng(n){let x=(n*48271+17)%2147483647;return ()=>{x=(x*48271)%2147483647;return x/2147483647}}
+function pick(a,r){return a[Math.floor(r()*a.length)]}
+function makeMC(q,correct,wrong,why,seed){
+  const opts=shuffle([String(correct),...wrong.map(String)],seeded(seed+7919));
+  return {q,opts,ans:opts.indexOf(String(correct)),why};
+}
+function fullMath(test){
+ const r=bankRng(test*997+31), N=(a,b)=>Math.floor(r()*(b-a+1))+a, out=[];
+ const topics=[
+  (i)=>{let a=N(2,12),x=N(2,12),b=N(1,15),c=a*x+b;return [`${a}x + ${b} = ${c} tənliyini həll edin.`,x,[x+1,x-1,x+2],`Əvvəl ${b} çıxılır: ${a}x = ${c-b}. Sonra ${a}-ya bölünür: x = ${x}.`]},
+  (i)=>{let base=N(2,18)*10,p=N(1,9)*10,v=base*p/100;return [`${base} ədədinin ${p}%-ni tapın.`,v,[v+base/10,v-base/10,v+5],`${base} · ${p}/100 = ${v}.`]},
+  (i)=>{let a=N(2,9),b=N(2,9),c=N(2,8);let v=a*c+b*c;return [`${a}·${c} + ${b}·${c} ifadəsini hesablayın.`,v,[v+c,v-c,v+2],`Ortaq vurğunu mötərizəyə alaq: (${a}+${b})·${c} = ${v}.`]},
+  (i)=>{let x=N(1,9),y=N(1,9),sum=x+y,prod=x*y;return [`Kökləri ${x} və ${y} olan kvadrat tənliyin kökləri cəmini tapın.`,sum,[prod,sum+1,sum-1],`Köklərin cəmi ${x}+${y}=${sum}-dir.`]},
+  (i)=>{let a=N(1,15),d=N(2,7),v=a+4*d;return [`İlk həddi ${a}, fərqi ${d} olan ədədi silsilənin 5-ci həddini tapın.`,v,[v+d,v-d,a+5*d],`a₅ = a₁ + 4d = ${a} + 4·${d} = ${v}.`]},
+  (i)=>{let a=N(2,5),n=N(2,5),v=a**n;return [`${a}^${n} qüvvətinin qiymətini tapın.`,v,[v+a,v-a,a*n],`${a} ədədi öz-özünə ${n} dəfə vurulur: ${v}.`]},
+  (i)=>{let a=N(3,12),b=N(3,12),v=a*b;return [`Tərəfləri ${a} sm və ${b} sm olan düzbucaqlının sahəsini tapın.`,v,[2*(a+b),a+b,v+2],`S = a·b = ${a}·${b} = ${v} sm².`]},
+  (i)=>{let a=N(25,75),v=180-a- (N(20,60));let b=180-a-v;return [`Üçbucağın iki bucağı ${a}° və ${b}°-dir. Üçüncü bucağı tapın.`,v,[v+10,v-10,180-v],`Üçbucağın daxili bucaqlarının cəmi 180°-dir: 180−${a}−${b}=${v}°.`]},
+  (i)=>{let red=N(2,8),blue=N(2,8),total=red+blue;return [`Qutuda ${red} qırmızı və ${blue} mavi kürə var. Təsadüfi seçilən kürənin qırmızı olması ehtimalı neçədir?`,`${red}/${total}`,[`${blue}/${total}`,`${red}/${blue}`,`${total}/${red}`],`Əlverişli hallar ${red}, bütün hallar ${total}-dir. Ehtimal ${red}/${total}.`]},
+  (i)=>{let a=N(10,40),b=N(10,40),v=(a+b)/2;return [`${a} və ${b} ədədlərinin ədədi ortasını tapın.`,v,[v+2,v-2,a+b],`Ədədi orta (${a}+${b})/2 = ${v}.`]},
+  (i)=>{let a=N(2,12),v=a*a;return [`Tərəfi ${a} sm olan kvadratın sahəsini hesablayın.`,v,[4*a,2*a,v+a],`Kvadratın sahəsi a²-dir: ${a}²=${v} sm².`]},
+  (i)=>{let a=N(2,10),v=Math.sqrt(a*a);return [`√${a*a} ifadəsinin qiymətini tapın.`,v,[v+1,v-1,a*a],`Müsbət kvadrat kök ${v}-dir, çünki ${v}²=${a*a}.`]},
+  (i)=>{let a=N(2,9),b=N(2,9),v=a*b;return [`${a}:${b} nisbətində birinci hədd ${a*3} olarsa, ikinci hədd neçə olar?`,b*3,[a*3,b*2,b*4],`Nisbətin hər iki həddi 3-ə vurulub: ${a*3}:${b*3}.`]},
+  (i)=>{let speed=N(30,90),time=N(2,5),v=speed*time;return [`Saatda ${speed} km sürətlə ${time} saat gedən avtomobil neçə km yol qət edər?`,v,[speed+time,v+speed,v-time],`Yol = sürət · zaman = ${speed}·${time}=${v} km.`]},
+  (i)=>{let a=N(2,8),x=N(2,9),b=N(1,9),c=(x+b)*a;return [`${a}(x − ${b}) = ${c} tənliyini həll edin.`,x+b,[x,x+b+1,x+b-1],`Hər iki tərəfi ${a}-ya bölürük: x−${b}=${c/a}. Buradan x=${x+b}.`]},
+  (i)=>{let a=N(1,8),b=N(2,9),v=a+b+1;return [`x − ${a} > ${b} bərabərsizliyini ödəyən ən kiçik tam ədədi tapın.`,v,[v+1,v-1,b],`x > ${a+b}; ən kiçik tam həll ${v}-dir.`]},
+  (i)=>{let a=N(2,7),b=N(1,9),x=N(2,8),v=a*x+b;return [`f(x)=${a}x+${b} olarsa, f(${x})-i tapın.`,v,[v+a,v-b,a*x],`f(${x})=${a}·${x}+${b}=${v}.`]},
+  (i)=>{let a=N(3,10),b=N(2,8),v=2*(a+b);return [`Tərəfləri ${a} sm və ${b} sm olan düzbucaqlının perimetrini tapın.`,v,[a*b,a+b,v+2],`P=2(a+b)=2(${a}+${b})=${v} sm.`]},
+  (i)=>{let rad=N(2,9),v=2*rad;return [`Radiusu ${rad} sm olan çevrənin diametrini tapın.`,v,[rad,rad*3,v+2],`Diametr radiusun iki qatıdır: d=2r=2·${rad}=${v} sm.`]},
+  (i)=>{let a=N(2,8),b=N(2,8),v=a+b;return [`Birinci ədəd ${a}, ikinci ədəd ondan ${b} vahid böyükdür. İkinci ədədi tapın.`,v,[a*b,a+b+1,a-b],`${a}+${b}=${v}.`]},
+  (i)=>{let a=N(2,9),v=a*2;return [`|x|=${a} tənliyinin neçə həqiqi kökü var?`,2,[1,0,3],`x=${a} və x=−${a} olmaqla iki həqiqi kök var.`]},
+  (i)=>{let a=N(2,5),b=N(2,5),v=a**b;return [`${a}^${b} ifadəsinin qiyməti hansıdır?`,v,[v+1,v-1,a*b],`${a} ədədinin ${b}-ci qüvvəti ${v}-dir.`]},
+  (i)=>{let a=N(2,9),b=N(2,9),v=a+b;return [`x+y=${v}, x=${a} olarsa, y-ni tapın.`,b,[b+1,b-1,v],`y=${v}−${a}=${b}.`]},
+  (i)=>{let a=N(10,40),p=N(10,40),v=a*(1+p/100);return [`${a} manatlıq məhsulun qiyməti ${p}% artırıldı. Yeni qiyməti tapın.`,Number(v.toFixed(2)),[Number((a*(1-p/100)).toFixed(2)),a+p,Number((v+2).toFixed(2))],`Yeni qiymət ${a}·(1+${p}/100)=${v.toFixed(2)} manatdır.`]},
+  (i)=>{let a=N(1,5),b=N(1,6),x=N(2,6),v=a*x*x+b;return [`P(x)=${a}x²+${b} olarsa, P(${x})-i hesablayın.`,v,[v+a,v-b,a*x+b],`P(${x})=${a}·${x}²+${b}=${v}.`]}
+ ];
+ for(let i=0;i<25;i++){let z=topics[i](i);let correct=String(z[1]),wrong=z[2].map(String).filter(x=>x!==correct);while(wrong.length<3)wrong.push(String(Number(correct)+wrong.length+2));out.push(makeMC(z[0],correct,wrong.slice(0,3),z[3],test*100+i))}
+ return out;
+}
+const azNouns=["şagird","müəllim","tədqiqatçı","səyyah","yazıçı","rəssam","idmançı","həkim","mühəndis","kitabxanaçı","bağban","memar"];
+const azVerbs=["oxudu","araşdırdı","hazırladı","izah etdi","müşahidə etdi","yazdı","təqdim etdi","öyrəndi","qeyd etdi","müqayisə etdi"];
+const azAdjs=["maraqlı","diqqətli","məhsuldar","qədim","səmərəli","rəngarəng","vacib","çətin","faydalı","sakit"];
+const azNouns2=["məqalə","layihə","hekayə","təcrübə","məruzə","kitab","məktub","tapşırıq","nəticə","sərgi"];
+function azLastVowel(word){let m=word.toLowerCase().match(/[aıoueəiöü](?!.*[aıoueəiöü])/);return m?m[0]:"ə"}
+function azBack(v){return "aıou".includes(v)}
+function fullAz(test){
+ const r=bankRng(test*1301+71),out=[];
+ const n=pick(azNouns,r),v=pick(azVerbs,r),adj=pick(azAdjs,r),obj=pick(azNouns2,r);
+ const templates=[
+ ()=>{let a=pick(["məktəbli","kitabxanaçı","bağban","səyyah","rəssam","mühəndis"],r);return [`“${a}” sözündə neçə heca var?`,String((a.match(/[aıoueəiöü]/gi)||[]).length),["1","2","4"],`Hecaların sayı sözdəki sait səslərin sayına bərabərdir.`]},
+ ()=>{let a=pick(["duz","su","daş","gül","kitab","yol"],r),s=pick(["-lu","-çu","-lıq","-daş"],r);let word=a+s;return [`“${word}” sözü hansı yolla yaranıb?`,"Sözdüzəltmə şəkilçisi ilə",["Sözlərin birləşməsi ilə","Səs düşümü ilə","İxtisar yolu ilə"],`Kökə sözdüzəldici şəkilçi artırılaraq yeni söz yaradılıb.`]},
+ ()=>{let a=pick(["cəsur","çevik","qəmgin","sürətli","gözəl","mehriban"],r),pairs={cəsur:"igid",çevik:"cəld",qəmgin:"kədərli",sürətli:"cəld",gözəl:"qəşəng",mehriban:"nəvazişli"};return [`“${a}” sözünün yaxınmənalı qarşılığını seçin.`,pairs[a],["qorxaq","laqeyd","kobud"],`“${a}” sözü verilən variantda yaxınmənalı sözlə ifadə olunub.`]},
+ ()=>{let a=pick(["geniş","isti","uca","ağır","sakit","şən"],r),pairs={geniş:"dar",isti:"soyuq",uca:"alçaq",ağır:"yüngül",sakit:"səs-küylü",şən:"kədərli"};return [`“${a}” sözünün antonimini seçin.`,pairs[a],["böyük","yaxın","oxşar"],`Antonimlər əks mənalı sözlərdir: ${a} — ${pairs[a]}.`]},
+ ()=>{let a=pick(["gözəl","müəllim","sürətlə","düşünmək","sevinc"],r),type={"gözəl":"sifət","müəllim":"isim","sürətlə":"zərf","düşünmək":"feil","sevinc":"isim"};return [`“${a}” sözü hansı nitq hissəsidir?`,type[a],["əvəzlik","qoşma","bağlayıcı"],`“${a}” sözü ${type[a]} kimi işlənir.`]},
+ ()=>{let a=pick(["uşaqlar","kitablar","çiçəklər","şəhərlər","qələmlər"],r);return [`“${a}” sözünün tək formasını seçin.`,a.replace(/lar$|lər$/,""),["uşaqlar","evlər","dəftərlər"].filter(x=>x!==a).slice(0,3).concat(["qələm"]).slice(0,3),`Cəm şəkilçisi -lar/-lər çıxarıldıqda tək forma alınır.`]},
+ ()=>{let a=pick(["Mən bu gün kitabxanaya gedəcəyəm.","Quşlar səhər tezdən oxuyur.","Hava çox gözəldir."],r);return [`Verilmiş cümlənin sonunda hansı durğu işarəsi işlənməlidir? “${a.slice(0,-1)}”`,"Nöqtə",["Sual işarəsi","Nida işarəsi","Vergül"],"Bitmiş nəqli cümlənin sonunda nöqtə qoyulur." ]},
+ ()=>{let a=pick(["üç kitab","beş şagird","on iki gün","yeddi qələm"],r);return [`“${a}” birləşməsində say hansı məna növünü bildirir?`,"Miqdar sayı",["Sıra sayı","Kəsr sayı","Qeyri-müəyyən əvəzlik"],"Əşyanın konkret miqdarını bildirən say miqdar sayıdır."]},
+ ()=>{let a=pick(["mən","sən","biz","onlar","həmin"],r);return [`“${a}” sözü hansı nitq hissəsinə aiddir?`,"Əvəzlik",["İsim","Sifət","Zərf"],"Əvəzlik şəxs və ya əşya adını birbaşa çəkmədən bildirir."]},
+ ()=>{let a=pick(["sakitcə","sürətlə","diqqətlə","asta-asta"],r);return [`“${a}” sözü əsasən hansı suala cavab verir?`,"Necə?",["Kim?","Nə qədər?","Hansı?"],"Tərzi-hərəkət zərfləri necə? sualına cavab verir."]},
+ ()=>{let a=pick(["uşaq","kitab","məktəb","dost","ağac"],r);return [`“${a}” sözünün cəm formasını seçin.`,a+(azBack(azLastVowel(a))?"lar":"lər"),["-çı","-lıq","-dan"],"Azərbaycan dilində isimlər -lar/-lər şəkilçisi ilə cəmlənir."]},
+ ()=>{let a=pick(["Mən məktubu yazdım.","Şagird məsələni həll etdi.","Aysel şəkil çəkdi."],r);return [`“${a}” cümləsində tamamlığı müəyyən edin.`,a.includes("məktubu")?"məktubu":a.includes("məsələni")?"məsələni":"şəkil",["Mən","Şagird","Aysel"],"Tamamlıq hərəkətin obyektini bildirir və burada təsirlik/başqa hal formasındadır."]},
+ ()=>{let a=pick(["üçün","qədər","kimi","ilə"],r);return [`Aşağıdakılardan hansı qoşmadır?`,a,["və","amma","çünki"],"Qoşma sözlər arasında məna əlaqəsi yaradan köməkçi nitq hissəsidir."]},
+ ()=>{let a=pick(["sevinc","dostluq","gözəllik","azadlıq"],r);return [`“${a}” sözünün kökünü müəyyən edin.`,a==="dostluq"?"dost":a==="gözəllik"?"gözəl":a==="azadlıq"?"azad":"sev",["-lıq","-lik","-luq"],"Sözün kökü əsas leksik mənanı daşıyan hissədir."]},
+ ()=>{let a=pick(["Yaşıl yarpaqlar küləkdə yellənirdi.","Balaca uşaq gülümsədi.","Maraqlı kitab masadadır."],r);return [`“${a}” cümləsində təyini seçin.`,a.startsWith("Yaşıl")?"Yaşıl":a.startsWith("Balaca")?"Balaca":"Maraqlı",["yarpaqlar","uşaq","kitab"],"Təyin isimlə ifadə olunan üzvün əlamətini bildirir."]},
+ ()=>{let a=pick(["yazıçı","balıqçı","dəmirçi","sürücü"],r);return [`“${a}” sözü hansı nitq hissəsidir?`,"İsim",["Feil","Zərf","Bağlayıcı"],"Peşə və şəxs adı bildirən söz isimdir."]},
+ ()=>{let a=pick(["gələcək","oxuyacaq","yazacaq","görəcək"],r);return [`“${a}” feilinin zamanı hansıdır?`,"Gələcək zaman",["Keçmiş zaman","İndiki zaman","Əmr şəkli"],"-acaq/-əcək şəkilçisi qəti gələcək zamanı bildirir."]},
+ ()=>{let a=pick(["kitabxana","gülərüz","ayaqqabı","dəvəquşu"],r);return [`“${a}” sözü quruluşca necədir?`,"Mürəkkəb söz",["Sadə söz","Düzəltmə söz","İxtisar söz"],"Mürəkkəb söz iki və ya daha artıq leksik vahidin birləşməsi ilə yaranır."]},
+ ()=>{let a=pick(["Sən sabah gələcəksənmi?","Bu gün hava açıqdır.","Nə gözəl mənzərədir!"],r);return [`“${a}” cümləsi məqsəd və intonasiyaya görə hansıdır?`,a.includes("?")?"Sual cümləsi":a.includes("!")?"Nida cümləsi":"Nəqli cümlə",["Əmr cümləsi","Nida cümləsi","Sual cümləsi"].filter(x=>x!==(a.includes("?")?"Sual cümləsi":a.includes("!")?"Nida cümləsi":"Nəqli cümlə")),"Cümlənin məqsədi və intonasiyası onun növünü müəyyən edir."]},
+ ()=>{let a=pick(["qapı","kitab","dəftər","qələm"],r);let last=azLastVowel(a),suf=azBack(last)?"a":"ə";if(/[aıoueəiöü]$/.test(a))suf="y"+suf;return [`“${a}” sözünü yönlük halda işlədilmiş variantdan seçin.`,a+suf,[a+"dan",a+"ın",a+"i"],"Yönlük hal -a/-ə şəkilçisi ilə düzəlir; saitlə bitən sözlərdə bitişdirici y işlənir."]},
+ ()=>{let a=pick(["gül","göl","daş","baş"],r);return [`“${a}” sözü hansı nitq hissəsinə aiddir?`,"İsim",["Sifət","Feil","Ədat"],"Əşya və anlayış adı bildirən söz isimdir."]},
+ ()=>{let a=pick(["kitab","qələm","məktəb","şəhər"],r);let last=azLastVowel(a),suf=last==="a"||last==="ı"?"ın":last==="o"||last==="u"?"un":last==="ö"||last==="ü"?"ün":"in";if(/[aıoueəiöü]$/.test(a))suf="n"+suf;return [`“${a}” sözünün yiyəlik hal formasını seçin.`,a+suf,[a+"dan",a+"a",a+"ı"],"Yiyəlik hal mənsubiyyət əlaqəsi yaradır və -ın/-in/-un/-ün şəkilçilərini qəbul edir."]},
+ ()=>{let a=pick(["çünki","amma","və","lakin"],r);return [`“${a}” sözü hansı köməkçi nitq hissəsidir?`,"Bağlayıcı",["Qoşma","Ədat","Modal söz"],"Bağlayıcı sözləri və cümlələri əlaqələndirir."]},
+ ()=>{let a=pick(["müəllim","şagird","kitab","çiçək"],r);let last=azLastVowel(a),suf=last==="a"||last==="ı"?"ı":last==="o"||last==="u"?"u":last==="ö"||last==="ü"?"ü":"i";if(/[aıoueəiöü]$/.test(a))suf="y"+suf;return [`“${a}” sözünün təsirlik hal formasını seçin.`,a+suf,[a+"dan",a+"a",a+"ın"],"Təsirlik hal müəyyənlik bildirir; saitlə bitən sözlərdə bitişdirici y işlənir."]},
+ ()=>{let a=pick(["bu gün","sabah","dünən","hər axşam"],r);return [`“${a}” zaman zərfi hansı suala cavab verir?`,"Nə vaxt?",["Harada?","Necə?","Nə üçün?"],"Zaman zərfləri hərəkətin nə vaxt baş verdiyini bildirir."]}
+ ];
+ for(let i=0;i<25;i++){let z=templates[i]();let wrong=z[2].filter(x=>x!==z[1]);while(wrong.length<3)wrong.push("Digər variant");out.push(makeMC(z[0],z[1],wrong.slice(0,3),z[3],test*100+i))}
+ return out;
+}
+const enSubjects=["students","researchers","teachers","travellers","designers","athletes","volunteers","scientists","writers","engineers"];
+const enVerbs=["complete","prepare","discuss","organise","discover","explain","review","improve","publish","develop"];
+function fullEnglish(test){
+ const r=bankRng(test*1877+97),out=[],sub=pick(enSubjects,r),verb=pick(enVerbs,r);
+ const forms=[
+ ()=>{let s=pick(["She","He","My brother","The teacher","Our neighbour"],r),v=pick(["go","study","watch","teach","finish"],r);return [`${s} ___ to work every weekday.`,v+(["go","watch","teach","finish"].includes(v)?"es": "ies"),[v,v+"ed",v+"ing"],"The Present Simple takes -s/-es with a third-person singular subject."]},
+ ()=>{let a=pick(["If I had more free time","If she studied harder","If they lived nearby","If we knew the answer"],r);return [`${a}, I/she/they/we ___ more often.`,pick(["would practise","will practised","would practising"],r)==="would practise"?"would practise":"would practise",["will practise","practised","would practising"],"The second conditional uses would + base verb in the result clause."]},
+ ()=>{let noun=pick(["The report","The new bridge","The classroom","The final project"],r);return [`${noun} ___ by the team last month.`,"was completed",["is completing","has complete","completes"],"Past Simple passive: was/were + past participle."]},
+ ()=>{let word=pick(["reliable","generous","reluctant","accurate","essential"],r),syn={reliable:"dependable",generous:"giving",reluctant:"unwilling",accurate:"precise",essential:"necessary"};return [`Choose the closest meaning of “${word}”.`,syn[word],["temporary","uncertain","ordinary"],"The correct option is a synonym with a similar meaning."]},
+ ()=>{let year=pick(["2018","2020","last June","the beginning of May"],r);return [`She has worked at this company ___ ${year}.`,"since",["for","during","while"],"Use since with the point in time when an action began."]},
+ ()=>{let subj=pick(["Neither answer","Each student","Every applicant","One of the books"],r);return [`${subj} ___ suitable for the task.`,"is",["are","were","be"],"Neither, each and every are treated as singular in this structure."]},
+ ()=>{let adj=pick(["interest","success","care","beauty","confidence"],r),correct={interest:"interesting",success:"successful",care:"careful",beauty:"beautiful",confidence:"confident"};return [`Choose the adjective form of “${adj}”.`,correct[adj],["interestly","successing","carelessful"],"The sentence requires an adjective; the selected form is the correct adjective derived from the noun."]},
+ ()=>{let past=pick(["we arrived","the guests came","the lesson began","I reached the station"],r);return [`By the time ${past}, the event ___.`,"had started",["has started","starts","will start"],"Past Perfect marks the action that happened before another past event."]},
+ ()=>{let adj=pick(["interested","keen","good","successful"],r),prep={interested:"in",keen:"on",good:"at",successful:"in"};return [`Choose the correct preposition: She is ${adj} ___ learning languages.`,prep[adj],["at","for","with"].filter(x=>x!==prep[adj]),"These adjective-preposition combinations are fixed collocations."]},
+ ()=>{let verb=pick(["said","explained","mentioned","admitted"],r);return [`He ${verb}, “I am busy.” Choose the correct reported form.`,"He said that he was busy.",["He said that I am busy.","He told that he busy.","He says he had busy."],"Reported speech commonly backshifts am to was when the reporting verb is in the past."]},
+ ()=>{let word=pick(["scarce","ancient","complex","minor","temporary"],r),opp={scarce:"abundant",ancient:"modern",complex:"simple",minor:"major",temporary:"permanent"};return [`Choose the opposite of “${word}”.`,opp[word],["similar","common","useful"],"The correct choice expresses the opposite meaning."]},
+ ()=>{let noun=pick(["information","advice","equipment","furniture"],r);return [`There isn't ___ ${noun} available at the moment.`,"much",["many","few","several"],"These nouns are uncountable, so much is used in negative sentences."]},
+ ()=>{let subj=pick(["I","she","they","we"],r);return [`I wish ${subj} ___ speak another language fluently.`,"could",["can","will","am"],"Wish + could expresses a desired ability that is not currently available."]},
+ ()=>{let pair=pick([["a decision","make"],["an effort","make"],["progress","make"],["a mistake","make"]],r);return [`Choose the correct collocation: ___ ${pair[0]}.`,pair[1],["do","take","have"],"The natural English collocation uses the verb make."]},
+ ()=>{let adj=pick(["tired","nervous","excited","surprised"],r);return [`Despite ___ ${adj}, she finished the presentation.`,"being",["be","was","to be"],"Despite is followed by a noun or gerund, not a finite clause."]},
+ ()=>{let person=pick(["The woman","The student","The artist","The scientist"],r);return [`${person} ___ won the prize thanked the audience.`,"who",["which","where","whose"],"Who is used for people in a defining relative clause."]},
+ ()=>{let rule=pick(["wear a helmet","submit the form today","show your ticket","follow the instructions"],r);return [`You ___ ${rule}; it is compulsory.`,"must",["might","would","could"],"Must expresses strong obligation or a rule."]},
+ ()=>{let day=pick(["Tuesday","April","the weekend","the beginning of the year"],r);return [`They have been friends ___ ${day}.`,"since",["for","during","by"],"Since introduces the starting point of a period."]},
+ ()=>{let w=pick(["accommodation","environment","necessary","opportunity"],r);return [`Choose the correctly spelled word.`,w,["acommodation","enviroment","neccessary"],"The first option is the standard spelling; the alternatives contain spelling errors."]},
+ ()=>{let cause=pick(["the traffic","the heavy rain","a power cut","a technical problem"],r);return [`The match was delayed ___ ${cause}.`,"because of",["although","despite of","whereas"],"Because of is followed by a noun phrase to give a reason."]},
+ ()=>{let q=pick(["Hardly had I sat down","Hardly had she arrived","Hardly had the lesson started"],r);return [`${q} ___ the phone rang.`,"when",["than","then","while"],"Hardly ... when is the standard inverted structure." ]},
+ ()=>{let adv=pick(["careful","confident","quiet","effective"],r),form={careful:"carefully",confident:"confidently",quiet:"quietly",effective:"effectively"};return [`She explained the topic ___ so everyone understood.` ,form[adv], [adv,adv+"ness","more "+adv], "An adverb is needed to describe how the action was performed."]},
+ ()=>{let w=pick(["maintain","obtain","reduce","assist"],r),syn={maintain:"preserve",obtain:"acquire",reduce:"decrease",assist:"help"};return [`Choose the closest meaning of “${w}”.`,syn[w],["ignore","damage","refuse"],"The selected word is the closest synonym in this context."]},
+ ()=>{let subj=pick(["we","they","I","she"],r);return [`If ${subj} finish early, ${subj} ___ home before dark.`,"will go",["went","would went","has gone"],"First conditional: if + present simple, will + base verb."]},
+ ()=>{let intro=pick(["Not only","Rarely","Never","Seldom"],r);return [`${intro} ___ such a thoughtful explanation.`,"have I heard",["I have heard","I heard have","heard I have"],"Negative or limiting adverbs at the beginning require subject-auxiliary inversion; have I heard is correct for this present perfect context."]}
+ ];
+ for(let i=0;i<25;i++){let z=forms[i]();let wrong=z[2].filter(x=>x!==z[1]);while(wrong.length<3)wrong.push("none of these");out.push(makeMC(z[0],z[1],wrong.slice(0,3),z[3],test*100+i))}
+ return out;
+}
+function makeQuestions(subject,test){
+ if(subject==="math") return fullMath(test);
+ if(subject==="az") return fullAz(test);
+ return fullEnglish(test);
+}
+
+</script>
+</body></html>
